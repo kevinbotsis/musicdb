@@ -1,0 +1,25 @@
+# ignore build directory
+target/
+
+# ignore local settings
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# maybe don't share passwords...
+.env
+
+# ignore log stuff
+*.log
+*.log.*
+# lock files made by java's logging library
+*.lck

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+    "-//Checkstyle//DTD SuppressionList Configuration 1.2//EN"
+    "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+<suppressions>
+  <!--
+    finalize() is intentionally overridden across model/service/UI classes to seal them
+    against the SpotBugs CT_CONSTRUCTOR_THROW finalizer-attack warning. Suppressing
+    NoFinalizer globally since every occurrence is deliberate.
+  -->
+  <suppress checks="NoFinalizer"/>
+</suppressions>
